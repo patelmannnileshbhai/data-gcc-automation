@@ -1,0 +1,42 @@
+# Seed companies: crawled FIRST on every run, no web search needed (trusted country label).
+# Format: domain,Country Name,industry_key        (industry_key: see config/industries_gcc.json)
+# These are well-known public GCC companies to get a run going; big groups rarely publish personal e-mails, so add your own
+# licensed / chamber-of-commerce / free-zone lists here for far better yield. Lines starting with # are ignored.
+adnoc.ae,United Arab Emirates,oil_gas
+emaar.com,United Arab Emirates,real_estate
+aldar.com,United Arab Emirates,real_estate
+nakheel.com,United Arab Emirates,real_estate
+damacproperties.com,United Arab Emirates,real_estate
+emiratesnbd.com,United Arab Emirates,banking_finance
+adcb.com,United Arab Emirates,banking_finance
+mashreq.com,United Arab Emirates,banking_finance
+dib.ae,United Arab Emirates,banking_finance
+du.ae,United Arab Emirates,telecom
+dpworld.com,United Arab Emirates,logistics
+emirates.com,United Arab Emirates,aviation
+etihad.com,United Arab Emirates,aviation
+flydubai.com,United Arab Emirates,aviation
+aramco.com,Saudi Arabia,oil_gas
+sabic.com,Saudi Arabia,manufacturing
+stc.com.sa,Saudi Arabia,telecom
+mobily.com.sa,Saudi Arabia,telecom
+alrajhibank.com.sa,Saudi Arabia,banking_finance
+riyadbank.com,Saudi Arabia,banking_finance
+snb.com.sa,Saudi Arabia,banking_finance
+qnb.com,Qatar,banking_finance
+ooredoo.qa,Qatar,telecom
+qatarenergy.qa,Qatar,oil_gas
+qatarairways.com,Qatar,aviation
+nbk.com,Kuwait,banking_finance
+kfh.com,Kuwait,banking_finance
+zain.com,Kuwait,telecom
+kpc.com.kw,Kuwait,oil_gas
+omantel.om,Oman,telecom
+bankmuscat.com,Oman,banking_finance
+oq.com,Oman,oil_gas
+batelco.com,Bahrain,telecom
+nbbonline.com,Bahrain,banking_finance
+alba.com.bh,Bahrain,manufacturing
+
+# Previously tested public company profile
+kaidolab.com,United Arab Emirates,technology

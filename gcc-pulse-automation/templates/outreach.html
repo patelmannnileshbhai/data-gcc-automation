@@ -1,0 +1,1156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ForITus Outreach Desk</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f0e0c'/%3E%3Cpath d='M8 22V10h10M8 16h7' stroke='%23ff5a36' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='23' cy='21' r='2.6' fill='%23d7f171'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0f0e0c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f0d0b;--side:#000;--panel:#161210;--panel2:#1d1915;--line:#2b241f;--or:#ff572b;--or2:#ff754d;--tx:#f5eee7;--mut:#a09386;--ok:#8bc98a;--bad:#ff6262;--warn:#e8b65c;--sw:260px;
+--serif:"Fraunces","Playfair Display",Georgia,serif;--sans:"Inter",system-ui,"Segoe UI",sans-serif;--mono:"JetBrains Mono","IBM Plex Mono",Consolas,monospace}
+*{box-sizing:border-box}
+html{scrollbar-gutter:stable;overflow-y:scroll}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 var(--sans)}
+aside{position:fixed;top:0;left:0;bottom:0;width:var(--sw);background:var(--side);border-right:1px solid var(--line);padding:26px 22px;display:flex;flex-direction:column;overflow-y:auto;overflow-x:hidden;z-index:5}
+main{margin-left:var(--sw);padding:34px 44px 80px;min-width:0}
+.brand{font:600 34px var(--serif);letter-spacing:-.5px}.brand i{color:var(--or);font-style:italic}.brand small{display:block;font:400 11px var(--mono);letter-spacing:4px;color:var(--mut);margin-top:4px;text-transform:none}
+nav{margin:34px 0 0;display:flex;flex-direction:column}
+.nv{display:flex;align-items:center;gap:14px;padding:10px 0;color:var(--tx);text-decoration:none;position:relative}
+.nv i{font:500 12px var(--mono);font-style:normal;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--mut);background:var(--side);z-index:1;flex:none}
+.nv:not(:last-child)::after{content:"";position:absolute;left:20px;top:52px;height:18px;border-left:1px dashed var(--line)}
+.nv span{font-size:16px;flex:1}
+.nv.on i{background:var(--or);border-color:var(--or);color:#100e0c;box-shadow:0 0 0 5px #ff572b22}.nv:hover i{border-color:var(--or)}
+.sp{flex:1}.sub{display:flex;gap:12px;align-items:center;padding:11px 0;color:var(--tx);text-decoration:none;font-size:15px;opacity:.85}.sub:hover,.sub.on{color:var(--or);opacity:1}
+.stat{margin-top:12px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font:12px/1.9 var(--mono);color:var(--mut);background:#14100e}.stat div{display:flex;justify-content:space-between;gap:10px}.stat em{font-style:normal;color:var(--ok)}.stat em.hot{color:var(--or)}
+main small,.lab{font:500 11px var(--mono);letter-spacing:2.5px;color:var(--mut);text-transform:uppercase}
+main>small{display:block;margin:0 0 12px}
+h1{font:400 56px/1.05 var(--serif);margin:6px 0 10px;letter-spacing:-1.5px}
+h1 .orange{color:var(--or);font-style:italic}
+h2{font:400 28px/1.2 var(--serif);margin:0 0 10px}
+h3{font:500 21px/1.3 var(--serif);margin:0 0 10px}
+h4{font:500 11px var(--mono);letter-spacing:2px;color:var(--mut);text-transform:uppercase;margin:18px 0 8px}
+.orange{color:var(--or)}
+p{color:var(--mut)}
+label{font:500 12px var(--mono);letter-spacing:1px;color:var(--tx)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;margin:20px 0;overflow-x:auto}
+.action{padding:13px 22px;border-radius:99px;border:1px solid var(--or);background:var(--or);color:#100e0c;font:600 14px var(--sans);cursor:pointer;transition:.15s;margin:0 8px 8px 0}
+.action:hover:not(:disabled){background:var(--or2);border-color:var(--or2)}
+.action:disabled{opacity:.4;cursor:not-allowed}
+.count{font:500 40px var(--serif);color:var(--or)}
+select,input,textarea{background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font:14px var(--sans);outline:none}
+input{width:280px}
+select:focus,input:focus,textarea:focus{border-color:var(--or)}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{text-align:left;padding:12px 14px;font:500 11px var(--mono);letter-spacing:2px;color:var(--mut);text-transform:uppercase;white-space:nowrap;background:var(--panel2);border-bottom:1px solid var(--line)}
+td{padding:11px 14px;border-top:1px solid var(--line);text-align:left}
+tbody tr:hover td{background:#251b15}
+hr{border:0;border-top:1px solid var(--line)}
+@media(max-width:1100px){:root{--sw:0px}aside{position:static;width:auto;height:auto;border-right:0;border-bottom:1px solid var(--line);padding:16px 22px}main{padding:24px 20px 80px}h1{font-size:34px}}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px 22px}
+.sgrid .wide{grid-column:1/-1}
+.fld label{display:block;margin-bottom:6px}
+.fld input,.fld select,.fld textarea{width:100%}
+.fld textarea{min-height:96px;resize:vertical;line-height:1.5}
+.fld .hint{display:block;margin-top:6px;font:12px var(--sans);color:var(--mut)}
+.fld.bad input,.fld.bad select,.fld.bad textarea{border-color:var(--bad)}
+.fld.bad .hint{color:var(--bad)}
+.fld input:disabled,.fld select:disabled,.fld textarea:disabled{opacity:.45;cursor:not-allowed}
+.rng{display:flex;align-items:center;gap:14px}.rng input{flex:1;padding:0;accent-color:var(--or)}.rng output{font:500 13px var(--mono);min-width:42px;text-align:right;color:var(--or)}
+.mrow{display:flex;gap:10px}.mrow input{flex:1;width:auto}
+.pill{display:inline-flex;align-items:center;font:500 12px var(--mono);padding:5px 12px;border-radius:99px;border:1px solid var(--line);color:var(--mut)}
+.pill.ok{color:var(--ok);border-color:#2f4a31}.pill.err{color:var(--bad);border-color:#5a2a2a}
+.ghost{padding:13px 22px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--tx);font:500 14px var(--sans);cursor:pointer;transition:.15s}.ghost:hover:not(:disabled){border-color:var(--or);color:var(--or)}.ghost:disabled{opacity:.4;cursor:not-allowed}
+.ptop{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}.ptop h3{margin:0}
+.savebar{position:sticky;bottom:18px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:14px 18px;box-shadow:0 14px 40px #000a;z-index:4}
+.savebar .action,.savebar .ghost{margin:0}
+.savebar .msg{flex:1;min-width:200px;font:13px var(--sans);color:var(--mut)}.savebar .msg.dirty{color:var(--or)}.savebar .msg.err{color:var(--bad)}.savebar .msg.ok{color:var(--ok)}
+.lock{display:flex;gap:10px;align-items:center;margin:8px 0;color:var(--tx)}.lock input{width:auto}
+pre.pv{white-space:pre-wrap;word-break:break-word;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;font:12px/1.6 var(--mono);color:var(--mut);max-height:230px;overflow:auto;margin:6px 0 14px}
+.stat em.bad{color:var(--bad)}.stat em.mut{color:var(--mut)}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.mcard{display:flex;flex-direction:column;gap:6px;text-align:left;background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:16px;padding:16px;cursor:pointer;font:inherit;transition:.15s}
+.mcard:hover:not(:disabled){border-color:var(--or)}
+.mcard.on{border-color:var(--or);background:#211510;box-shadow:0 0 0 3px #ff572b22}
+.mcard:disabled{opacity:.55;cursor:not-allowed}
+.mcard .mt{font:500 20px var(--serif)}
+.mcard .mtag{font:500 11px var(--mono);letter-spacing:1.5px;text-transform:uppercase;color:var(--mut)}
+.mcard .ms{font-size:13px;color:var(--mut);line-height:1.5}
+.mcard .mr{font-size:12px;color:var(--warn)}
+.mcard .cur{font:500 10px var(--mono);letter-spacing:1.5px;text-transform:uppercase;color:var(--ok)}
+.effects{margin-top:16px;padding:14px 18px;border:1px dashed var(--line);border-radius:14px}
+.effects ul{margin:6px 0 0;padding-left:18px;color:var(--tx)}.effects li{margin:3px 0}
+.effects .pend{color:var(--or);font-size:13px;margin:8px 0 0}
+.stat em{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:150px}
+</style>
+</head>
+<body>
+
+<aside>
+<div class="brand">For<i>IT</i>us<small>OUTREACH DESK</small></div>
+<nav>
+<a class="nv" data-go="overview" href="#overview"><i>00</i><span>Overview</span></a>
+<a class="nv" data-go="leads" href="#leads"><i>01</i><span>Leads</span></a>
+<a class="nv" data-go="compose" href="#compose"><i>+</i><span>Compose</span></a>
+<a class="nv" data-go="research" href="#research"><i>02</i><span>Research</span></a>
+<a class="nv" data-go="review" href="#review"><i>03</i><span>Review Desk</span></a>
+<a class="nv" data-go="send" href="#send"><i>04</i><span>Send</span></a>
+<a class="nv" data-go="track" href="#track"><i>05</i><span>Track</span></a>
+</nav><div class="sp"></div>
+<a class="sub" href="/#/dnc">⊘ Do-not-contact</a>
+<a class="sub" data-go="settings" href="#settings">⚙ Settings</a>
+<a class="sub" href="/">← Back to GCC Pulse</a>
+<div class="stat"><div>AI<em id="st-ai">…</em></div><div>DELIVERY<em id="st-del">…</em></div><div>MODE<em id="st-mode">…</em></div></div>
+</aside>
+
+<main id="view"></main>
+
+<script>
+const view = document.getElementById("view");
+let records = [];
+
+function esc(value) {
+    const el = document.createElement("span");
+    el.textContent = value ?? "";
+    return el.innerHTML;
+}
+
+async function loadLeads() {
+    const res = await fetch("/api/outreach/leads");
+    if (!res.ok) throw new Error("Could not load leads");
+    records = await res.json();
+}
+
+async function overview() {
+    try {
+        await loadLeads();
+        view.innerHTML = `
+            <small>00 / OVERVIEW</small>
+            <h1>Outreach <span class="orange">Overview</span></h1>
+            <div class="panel">
+                <small>Total imported leads</small>
+                <div class="count">${records.length}</div>
+            </div>
+            <button class="action" onclick="go('leads')">View Leads</button>
+            <p>Sending is disabled. Leads require review.</p>
+        `;
+    } catch (e) {
+        view.textContent = e.message;
+    }
+}
+
+async function leads() {
+    try {
+        await loadLeads();
+        view.innerHTML = `
+            <small>01 / LEADS</small>
+            <h1>Outreach <span class="orange">Leads</span></h1>
+            <button class="action" onclick="importLeads()">
+                Import GCC Contacts
+            </button>
+            <input id="search" placeholder="Search leads..."
+                oninput="renderRows(this.value)">
+            <p id="message"></p>
+            <div class="panel">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Designation</th>
+                            <th>Company</th>
+                            <th>Country</th>
+                            <th>Industry</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="rows"></tbody>
+                </table>
+            </div>
+        `;
+        renderRows("");
+    } catch (e) {
+        view.textContent = e.message;
+    }
+}
+
+function renderRows(query) {
+    const filtered = records.filter(r =>
+        Object.values(r).join(" ").toLowerCase()
+        .includes(query.toLowerCase())
+    );
+
+    document.getElementById("rows").innerHTML =
+        filtered.map(r => `
+            <tr>
+                <td>${esc(r.full_name || "Company Contact")}</td>
+                <td>${esc(r.email)}</td>
+                <td>${esc(r.designation)}</td>
+                <td>${esc(r.company_name)}</td>
+                <td>${esc(r.country)}</td>
+                <td>${esc(r.industry)}</td>
+                <td>${esc(r.status)}</td>
+            </tr>
+        `).join("");
+}
+
+async function importLeads() {
+    try {
+        const res = await fetch("/api/outreach/import", {
+            method: "POST"
+        });
+        if (!res.ok) throw new Error("Import failed");
+        const data = await res.json();
+        await leads();
+        document.getElementById("message").textContent =
+            `Imported: ${data.imported} | Total: ${data.total}`;
+    } catch (e) {
+        document.getElementById("message").textContent = e.message;
+    }
+}
+
+const NAV={overview:()=>overview(),leads:()=>leads(),compose:()=>compose(),research:()=>research(),review:()=>reviewDesk(),send:()=>sendDesk(),track:()=>trackDesk(),settings:()=>outreachSettings()};
+let settingsDirty=false,SET_MODES=[];
+function modeById(id,modes){return (modes||SET_MODES).find(m=>m.id===id)||null;}
+function refreshSidebar(s){
+    const ai=document.getElementById("st-ai");
+    if(!ai) return;
+    ai.textContent=s.provider==="disabled"?"Off":s.model;
+    ai.title=ai.textContent;
+    const m=modeById(s.mode,s.modes);
+    const md=document.getElementById("st-mode"),dl=document.getElementById("st-del");
+    md.textContent=m?m.short:s.mode;
+    dl.textContent=m?m.delivery:"Off";
+    md.className=s.mode==="live"?"bad":(s.mode==="test"?"hot":"mut");
+    dl.className=s.mode==="live"?"bad":(s.mode==="test"?"":"mut");
+}
+async function getSettingsSafe(){
+    try{
+        const r=await fetch("/api/outreach/settings");
+        if(!r.ok) return null;
+        const s=await r.json();
+        if(s.modes) SET_MODES=s.modes;
+        refreshSidebar(s);
+        return s;
+    }catch(e){return null;}
+}
+window.addEventListener("beforeunload",e=>{if(settingsDirty){e.preventDefault();e.returnValue="";}});
+function go(key){
+    if(!NAV[key]) key="overview";
+    if(settingsDirty){
+        if(!confirm("You have unsaved settings changes. Leave without saving?")) return;
+        settingsDirty=false;
+    }
+    document.querySelectorAll("[data-go]").forEach(a=>a.classList.toggle("on",a.dataset.go===key));
+    view.innerHTML='<p class="lab">Loading…</p>';
+    history.replaceState(null,"","#"+key);
+    window.scrollTo(0,0);
+    NAV[key]();
+}
+document.querySelectorAll("[data-go]").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();go(a.dataset.go)}));
+go("overview");
+fetch("/api/outreach/settings").then(r=>r.ok?r.json():null).then(s=>{if(s){if(s.modes)SET_MODES=s.modes;refreshSidebar(s);}}).catch(()=>{});
+
+async function compose() {
+    await loadLeads();
+
+    view.innerHTML = `
+        <small>COMPOSE EMAIL</small>
+        <h1>Compose <span class="orange">Email</span></h1>
+
+        <div class="panel">
+            <label>Select recipient</label><br><br>
+            <select id="recipient" style="width:100%;padding:12px;background:#0f0d0b;color:white">
+                ${records.map(r => `
+                    <option value="${Number(r.id)}">
+                        ${esc(r.company_name)} - ${esc(r.email)}
+                    </option>
+                `).join("")}
+            </select>
+
+            <br><br>
+            <label>Subject</label><br><br>
+            <input id="subject" style="width:100%" placeholder="Email subject">
+
+            <br><br>
+            <label>Message</label><br><br>
+            <textarea id="body" rows="12"
+                style="width:100%;padding:14px;background:#0f0d0b;color:white;border:1px solid #2b241f"
+                placeholder="Write your email here..."></textarea>
+
+            <br><br>
+            <button class="action" onclick="saveDraft()">Save Draft</button>
+            <p id="draftMessage"></p>
+        </div>
+    `;
+}
+
+async function saveDraft() {
+    const msg = document.getElementById("draftMessage");
+
+    try {
+        const res = await fetch("/api/outreach/drafts", {
+            method: "POST",
+            headers: {"Content-Type": "application/json"},
+            body: JSON.stringify({
+                lead_id: document.getElementById("recipient").value,
+                subject: document.getElementById("subject").value,
+                body: document.getElementById("body").value
+            })
+        });
+
+        const data = await res.json();
+
+        if (!res.ok) throw new Error(data.error || "Save failed");
+
+        msg.textContent = "Draft saved successfully. ID: " + data.id;
+    } catch(e) {
+        msg.textContent = e.message;
+    }
+}
+
+
+async function reviewDesk() {
+    try {
+        const res = await fetch("/api/outreach/drafts");
+        if (!res.ok) throw new Error("Could not load drafts");
+
+        const drafts = await res.json();
+
+        view.innerHTML = `
+            <small>03 / REVIEW DESK</small>
+            <h1>Review <span class="orange">Desk</span></h1>
+            <p>Total drafts: ${drafts.length}</p>
+            <p id="reviewMessage"></p>
+
+            ${drafts.map(d => `
+                <div class="panel">
+                    <h3>${esc(d.company_name)}</h3>
+                    <p>Recipient: ${esc(d.email)}</p>
+                    <p>Status: <strong class="orange">${esc(d.status)}</strong></p>
+
+                    <label>Subject</label><br><br>
+                    <input id="subject-${Number(d.id)}"
+                        style="width:100%">
+
+                    <br><br>
+                    <label>Message</label><br><br>
+                    <textarea id="body-${Number(d.id)}"
+                        rows="7"
+                        style="width:100%;padding:12px;background:#0f0d0b;color:white;border:1px solid #2b241f"></textarea>
+
+                    <br><br>
+                    <button class="action"
+                        onclick="reviewAction(${Number(d.id)}, 'edit')">
+                        Save Changes
+                    </button>
+
+                    <button class="action"
+                        style="background:#8bc98a"
+                        onclick="reviewAction(${Number(d.id)}, 'approve')">
+                        Approve
+                    </button>
+
+                    <button class="action"
+                        style="background:#ff6262"
+                        onclick="reviewAction(${Number(d.id)}, 'reject')">
+                        Reject
+                    </button>
+                </div>
+            `).join("")}
+        `;
+
+        drafts.forEach(d => {
+            document.getElementById("subject-" + d.id).value = d.subject;
+            document.getElementById("body-" + d.id).value = d.body;
+        });
+
+    } catch(e) {
+        view.textContent = e.message;
+    }
+}
+
+async function reviewAction(id, action) {
+    const msg = document.getElementById("reviewMessage");
+
+    try {
+        const subject = document.getElementById("subject-" + id).value;
+        const body = document.getElementById("body-" + id).value;
+
+        if (action === "approve") {
+            const check = await fetch("/api/outreach/drafts");
+            if (!check.ok) throw new Error("Draft check failed");
+            const drafts = await check.json();
+            const saved = drafts.find(d => d.id === id);
+
+            if (!saved || saved.subject !== subject || saved.body !== body) {
+                throw new Error("Save changes before approving");
+            }
+        }
+
+        const res = await fetch("/api/outreach/review", {
+            method: "POST",
+            headers: {"Content-Type": "application/json"},
+            body: JSON.stringify({id, action, subject, body})
+        });
+
+        const data = await res.json();
+
+        if (!res.ok) throw new Error(data.error || "Review failed");
+
+        await reviewDesk();
+
+        document.getElementById("reviewMessage").textContent =
+            "Action completed: " + action;
+
+    } catch(e) {
+        msg.textContent = e.message;
+    }
+}
+
+
+async function research() {
+    try {
+        const res = await fetch("/api/outreach/research");
+        if (!res.ok) throw new Error("Research loading failed");
+
+        const rows = await res.json();
+
+        view.innerHTML = `
+            <small>02 / RESEARCH</small>
+            <h1>Lead <span class="orange">Research</span></h1>
+
+            <div class="panel">
+                <p>Total leads: ${rows.length}</p>
+                <p>RAG evidence available:
+                    ${rows.filter(r => r.evidence).length}
+                </p>
+                <p>AI summary: Ollama (on demand)</p>
+            </div>
+
+            ${rows.map(r => `
+                <div class="panel">
+                    <h2 class="orange">${esc(r.company_name)}</h2>
+                    <p>Name: ${esc(r.full_name || "Company Contact")}</p>
+                    <p>Email: ${esc(r.email)}</p>
+                    <p>Designation: ${esc(r.designation)}</p>
+                    <p>Country: ${esc(r.country)}</p>
+                    <p>Industry: ${esc(r.industry)}</p>
+                    <p>Website: ${esc(r.website_url)}</p>
+                    <p>Source: ${esc(r.source_url)}</p>
+                    <p>Verification: ${esc(r.verification_status)}</p>
+                    <p>RAG Score: ${esc(r.rag_score ?? "Not available")}</p>
+                    <hr style="border:1px solid #2b241f">
+                    
+<button class="action"
+    onclick="generateSummary(${Number(r.id)}, this)">
+    Generate AI Summary
+</button>
+
+<p id="ai-summary-${Number(r.id)}"
+   style="white-space:pre-wrap;line-height:1.7"></p>
+
+<h4>Collected Evidence</h4>
+
+                    <p style="line-height:1.7">
+                        ${esc(r.evidence || "No RAG evidence available")}
+                    </p>
+                </div>
+            `).join("")}
+        `;
+    } catch(e) {
+        view.textContent = e.message;
+    }
+}
+
+
+async function sendDesk() {
+    try {
+        const res = await fetch("/api/outreach/send-queue");
+        if (!res.ok) throw new Error("Queue loading failed");
+
+        const rows = await res.json();
+        const st = await getSettingsSafe();
+        const md = st ? modeById(st.mode, st.modes) : null;
+        const canSend = !md || md.sends;
+
+        view.innerHTML = `
+            <small>04 / SEND</small>
+            <h1>Send <span class="orange">Queue</span></h1>
+
+            <div class="panel">
+                <h3 class="orange">${esc((md ? md.label : "Test mode").toUpperCase())}</h3>
+                <p>${esc(md ? md.summary : "No real emails will be sent.")}</p>
+                ${canSend ? "" : '<p class="orange">Sending is switched off in this mode. Change it in Settings.</p>'}
+                <p>Approved drafts: ${rows.length}</p>
+            </div>
+
+            <p id="sendMessage"></p>
+
+            ${rows.map(d => `
+                <div class="panel">
+                    <h3>${esc(d.company_name)}</h3>
+                    <p>Recipient: ${esc(d.email)}</p>
+                    <p>Subject: ${esc(d.subject)}</p>
+                    <p>${esc(d.body)}</p>
+                    <p>Status: Approved</p>
+
+                    <button class="action"${canSend ? "" : " disabled"}
+                        onclick="testSend(${Number(d.id)}, this)">
+                        Simulate Send
+                    </button>
+                </div>
+            `).join("")}
+
+            ${rows.length === 0 ? "<p>No approved drafts.</p>" : ""}
+        `;
+    } catch(e) {
+        view.textContent = e.message;
+    }
+}
+
+async function testSend(id, button) {
+    if (!confirm("Simulate this email? No real email will be sent.")) return;
+
+    button.disabled = true;
+
+    try {
+        const res = await fetch("/api/outreach/send-test", {
+            method: "POST",
+            headers: {"Content-Type": "application/json"},
+            body: JSON.stringify({id})
+        });
+
+        const data = await res.json();
+
+        if (!res.ok) throw new Error(data.error || "Simulation failed");
+
+        await sendDesk();
+
+        document.getElementById("sendMessage").textContent =
+            "Simulation successful. No actual email sent.";
+
+    } catch(e) {
+        button.disabled = false;
+        document.getElementById("sendMessage").textContent = e.message;
+    }
+}
+
+
+async function trackDesk() {
+    try {
+        const res = await fetch("/api/outreach/tracking");
+        if (!res.ok) throw new Error("Tracking loading failed");
+
+        const rows = await res.json();
+
+        const st = await getSettingsSafe();
+        const md = st ? modeById(st.mode, st.modes) : null;
+
+        view.innerHTML = `
+            <small>05 / TRACK</small>
+            <h1>Outreach <span class="orange">Tracking</span></h1>
+
+            <div class="panel">
+                <h3>Delivery Summary</h3>
+                <p>Total records: ${rows.length}</p>
+                <p>Actual emails sent: 0</p>
+                <p>Simulated: ${rows.filter(r => r.status === "Simulated").length}</p>
+                <p>Delivery mode: ${esc(md ? md.label : "Test mode")}</p>
+            </div>
+
+            <div class="panel">
+                <h3>Delivery History</h3>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Company</th>
+                            <th>Recipient</th>
+                            <th>Subject</th>
+                            <th>Status</th>
+                            <th>Date (UTC)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        ${rows.map(r => `
+                            <tr>
+                                <td>${esc(r.company_name)}</td>
+                                <td>${esc(r.email)}</td>
+                                <td>${esc(r.subject)}</td>
+                                <td class="orange">${esc(r.status)}</td>
+                                <td>${esc(r.created_at)}</td>
+                            </tr>
+                        `).join("")}
+                    </tbody>
+                </table>
+            </div>
+        `;
+        await loadReplyDesk();
+    } catch(e) {
+        view.textContent = e.message;
+    }
+}
+
+
+async function loadReplyDesk() {
+    const responses = await Promise.all([
+        fetch("/api/outreach/tracking"),
+        fetch("/api/outreach/replies")
+    ]);
+
+    if (responses.some(r => !r.ok)) {
+        throw new Error("Reply data loading failed");
+    }
+
+    const deliveries = await responses[0].json();
+    const replies = await responses[1].json();
+
+    view.insertAdjacentHTML("beforeend", `
+        <div class="panel">
+            <h3 class="orange">Log a Test Reply</h3>
+
+            <p>Manual simulation only</p>
+
+            <select id="replyDelivery">
+                ${deliveries.filter(d => d.status === "Simulated").map(d => `
+                    <option value="${Number(d.id)}">
+                        ${esc(d.company_name)} - ${esc(d.email)}
+                    </option>
+                `).join("")}
+            </select>
+
+            <select id="replyClass">
+                <option>Interested</option>
+                <option>Not Interested</option>
+                <option>Follow-up Required</option>
+                <option>Unsubscribe</option>
+                <option>Other</option>
+            </select>
+
+            <textarea id="replyText"
+                placeholder="Enter test reply..."
+                style="width:100%;min-height:100px;margin-top:12px">
+            </textarea>
+
+            <button class="action" onclick="saveReply(this)">
+                Log Reply
+            </button>
+
+            <p id="replyMessage"></p>
+        </div>
+
+        <div class="panel">
+            <h3>Test Replies (${replies.length})</h3>
+
+            ${replies.map(r => `
+                <div style="padding:12px;border-bottom:1px solid #2b241f">
+                    <strong>${esc(r.company_name)}</strong>
+                    <p>${esc(r.classification)}</p>
+                    <p>${esc(r.reply_text)}</p>
+                    <small>${esc(r.created_at)} UTC | TEST</small>
+                </div>
+            `).join("")}
+        </div>
+    `);
+}
+
+async function saveReply(button) {
+    button.disabled = true;
+
+    try {
+        const res = await fetch("/api/outreach/replies", {
+            method: "POST",
+            headers: {"Content-Type": "application/json"},
+            body: JSON.stringify({
+                delivery_id: Number(document.getElementById("replyDelivery").value),
+                classification: document.getElementById("replyClass").value,
+                reply_text: document.getElementById("replyText").value
+            })
+        });
+
+        const data = await res.json();
+
+        if (!res.ok) throw new Error(data.error);
+
+        await trackDesk();
+
+        document.getElementById("replyMessage").textContent =
+            "Test reply saved successfully";
+
+    } catch(e) {
+        document.getElementById("replyMessage").textContent = e.message;
+        button.disabled = false;
+    }
+}
+
+
+
+const SET_SCHEMA=[
+ {id:"mode",title:"Delivery Mode",note:"Choose how sending behaves. Switch any time; it takes effect when you save.",fields:[
+  {key:"mode",label:"Mode",type:"mode",wide:true}]},
+ {id:"ai",title:"AI Engine",note:"The local model that writes research summaries and email drafts.",fields:[
+  {key:"provider",label:"AI provider",type:"select",options:[["ollama","Ollama (local)"],["disabled","Disabled"]]},
+  {key:"ollama_url",label:"Ollama address",type:"text",placeholder:"http://127.0.0.1:11434",hint:"Where Ollama is running."},
+  {key:"model",label:"Model",type:"model",wide:true,hint:"Pick from the models installed in Ollama, or type a name."},
+  {key:"temperature",label:"Creativity (temperature)",type:"range",min:0,max:1,step:0.05,hint:"Low gives steady wording, high gives more variety."},
+  {key:"max_tokens",label:"Maximum tokens",type:"number",min:50,max:2000,hint:"50 to 2000. Caps the length of each AI answer."},
+  {key:"timeout",label:"Timeout (seconds)",type:"number",min:10,max:300,hint:"10 to 300."}]},
+ {id:"email",title:"Email Writing",note:"These choices go straight into the AI prompt. The preview below shows the result.",fields:[
+  {key:"company_name",label:"Company name",type:"text",hint:"Used as the sender and the sign-off."},
+  {key:"tone",label:"Tone",type:"select",options:[["professional","Professional"],["friendly","Friendly"],["formal","Formal"],["concise","Concise"],["consultative","Consultative"]]},
+  {key:"email_max_words",label:"Email length limit (words)",type:"number",min:30,max:300},
+  {key:"research_max_words",label:"Research summary limit (words)",type:"number",min:30,max:300},
+  {key:"extra_instructions",label:"Extra instructions for the AI",type:"textarea",wide:true,max:600,placeholder:"For example: mention that we work with Gulf logistics firms.",hint:"Optional, up to 600 characters. Added to every email prompt."}]},
+ {id:"delivery",title:"Delivery",note:"",fields:[
+  {key:"smtp_host",label:"SMTP host",type:"text",placeholder:"smtp.example.com"},
+  {key:"smtp_port",label:"SMTP port",type:"number",min:1,max:65535},
+  {key:"sender_name",label:"Sender name",type:"text"},
+  {key:"sender_email",label:"Sender email",type:"email",placeholder:"name@company.com"},
+  {key:"reply_to",label:"Reply-to email",type:"email",placeholder:"replies@company.com"}]}
+];
+const SET_FIELDS=SET_SCHEMA.flatMap(g=>g.fields);
+const SET_JSON={"Content-Type":"application/json"};
+let settingsSnap="",settingsSaved=null,pvTimer=null;
+
+function setEl(key){return document.getElementById("os-"+key)}
+
+function fieldHTML(f){
+    const id="os-"+f.key;
+    let ctl="";
+    if(f.type==="select"){
+        ctl=`<select id="${id}">${f.options.map(o=>`<option value="${esc(o[0])}">${esc(o[1])}</option>`).join("")}</select>`;
+    }else if(f.type==="textarea"){
+        ctl=`<textarea id="${id}" maxlength="${f.max}" placeholder="${esc(f.placeholder||"")}"></textarea>`;
+    }else if(f.type==="range"){
+        ctl=`<div class="rng"><input id="${id}" type="range" min="${f.min}" max="${f.max}" step="${f.step}"><output id="${id}-out"></output></div>`;
+    }else if(f.type==="mode"){
+        ctl=`<input id="${id}" type="hidden"><div class="modes" id="os-modes"></div><div class="effects" id="os-effects"></div>`;
+    }else if(f.type==="model"){
+        ctl=`<div class="mrow"><input id="${id}" type="text" list="os-models" autocomplete="off"><button type="button" class="ghost" id="os-loadmodels">Load models</button></div><datalist id="os-models"></datalist>`;
+    }else{
+        const t=f.type==="number"?"number":(f.type==="email"?"email":"text");
+        const lim=f.type==="number"?` min="${f.min}" max="${f.max}"`:"";
+        ctl=`<input id="${id}" type="${t}"${lim} placeholder="${esc(f.placeholder||"")}">`;
+    }
+    const hint=f.hint?`<span class="hint" id="${id}-hint" data-hint="${esc(f.hint)}">${esc(f.hint)}</span>`:`<span class="hint" id="${id}-hint" data-hint=""></span>`;
+    return `<div class="fld${f.wide?" wide":""}" id="fld-${f.key}"><label for="${id}">${esc(f.label)}</label>${ctl}${hint}</div>`;
+}
+
+function setForm(s){
+    SET_FIELDS.forEach(f=>{
+        const el=setEl(f.key);
+        if(el) el.value=s[f.key]??"";
+    });
+    syncDynamic();
+}
+
+function readForm(){
+    const o={};
+    SET_FIELDS.forEach(f=>{
+        const el=setEl(f.key);
+        if(!el) return;
+        o[f.key]=(f.type==="number"||f.type==="range")?Number(el.value):el.value;
+    });
+    return o;
+}
+
+function renderModeCards(){
+    const box=document.getElementById("os-modes");
+    if(!box) return;
+    const cur=settingsSaved?settingsSaved.mode:"";
+    box.innerHTML=SET_MODES.map(m=>`
+        <button type="button" class="mcard" data-mode="${esc(m.id)}"${m.available?"":" disabled"}>
+            <span class="mtag">${esc(m.tag)}</span>
+            <span class="mt">${esc(m.label)}</span>
+            <span class="ms">${esc(m.summary)}</span>
+            ${m.available?"":`<span class="mr">${esc(m.reason)}</span>`}
+            ${m.id===cur?'<span class="cur">Current mode</span>':""}
+        </button>`).join("");
+    syncDynamic();
+}
+
+function syncDynamic(){
+    const mid=setEl("mode").value;
+    const mm=modeById(mid);
+    document.querySelectorAll("#os-modes .mcard").forEach(c=>c.classList.toggle("on",c.dataset.mode===mid));
+    const fx=document.getElementById("os-effects");
+    if(fx&&mm){
+        const changed=settingsSaved&&settingsSaved.mode!==mid;
+        fx.innerHTML=`<h4 style="margin-top:0">What ${esc(mm.label)} means</h4><ul>${mm.effects.map(e=>`<li>${esc(e)}</li>`).join("")}</ul>${changed?'<p class="pend">Not active yet. Save to switch to this mode.</p>':""}`;
+    }
+    const note=document.getElementById("os-note-delivery");
+    if(note&&mm){
+        note.textContent=mid==="live"
+            ?"These details are used to send real email."
+            :"Stored for later. They are not used while the mode is "+mm.label+".";
+    }
+    const t=setEl("temperature");
+    if(t) document.getElementById("os-temperature-out").textContent=Number(t.value).toFixed(2);
+    const off=setEl("provider").value==="disabled";
+    ["ollama_url","model","temperature","max_tokens","timeout"].forEach(k=>{setEl(k).disabled=off});
+    document.getElementById("os-loadmodels").disabled=off;
+}
+
+function validateForm(){
+    const v=readForm(),errs={};
+    const num=(k,min,max,name)=>{if(!Number.isFinite(v[k])||v[k]<min||v[k]>max) errs[k]=name+" must be between "+min+" and "+max;};
+    if(v.provider!=="disabled"){
+        if(!/^https?:\/\/\S+$/i.test(v.ollama_url.trim())) errs.ollama_url="Must start with http:// or https://";
+        if(!v.model.trim()) errs.model="Model is required";
+        num("temperature",0,1,"Temperature");
+        num("max_tokens",50,2000,"Maximum tokens");
+        num("timeout",10,300,"Timeout");
+    }
+    const mm=modeById(v.mode);
+    if(!mm) errs.mode="Pick a delivery mode";
+    else if(!mm.available) errs.mode=mm.label+" is not available yet";
+    if(!v.company_name.trim()) errs.company_name="Company name is required";
+    num("email_max_words",30,300,"Email length");
+    num("research_max_words",30,300,"Research length");
+    num("smtp_port",1,65535,"SMTP port");
+    ["sender_email","reply_to"].forEach(k=>{if(v[k].trim()&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v[k].trim())) errs[k]="Not a valid email address";});
+    SET_FIELDS.forEach(f=>{
+        const box=document.getElementById("fld-"+f.key),hint=document.getElementById("os-"+f.key+"-hint");
+        box.classList.toggle("bad",!!errs[f.key]);
+        hint.textContent=errs[f.key]||hint.dataset.hint;
+    });
+    return errs;
+}
+
+function updateBar(msg,kind){
+    const errs=validateForm();
+    const dirty=JSON.stringify(readForm())!==settingsSnap;
+    settingsDirty=dirty;
+    const bar=document.getElementById("os-msg");
+    if(!bar) return;
+    const n=Object.keys(errs).length;
+    document.getElementById("os-save").disabled=!dirty||n>0;
+    document.getElementById("os-discard").disabled=!dirty;
+    if(msg){bar.textContent=msg;bar.className="msg "+(kind||"");}
+    else if(n){bar.textContent="Fix "+n+(n>1?" fields":" field")+" before saving.";bar.className="msg err";}
+    else if(dirty){bar.textContent="Unsaved changes. Press Ctrl+S to save.";bar.className="msg dirty";}
+    else{bar.textContent="All changes saved.";bar.className="msg";}
+}
+
+function onSettingsChange(){
+    syncDynamic();
+    updateBar();
+    clearTimeout(pvTimer);
+    pvTimer=setTimeout(refreshPreview,350);
+}
+
+async function refreshPreview(){
+    const em=document.getElementById("os-pv-email"),rs=document.getElementById("os-pv-research");
+    if(!em) return;
+    if(Object.keys(validateForm()).length){return;}
+    try{
+        const res=await fetch("/api/outreach/settings/preview",{method:"POST",headers:SET_JSON,body:JSON.stringify(readForm())});
+        const d=await res.json();
+        if(!res.ok) throw new Error(d.error||"Preview failed");
+        if(!document.getElementById("os-pv-email")) return;
+        em.textContent=d.email_prompt;
+        rs.textContent=d.research_prompt;
+    }catch(e){
+        if(document.getElementById("os-pv-email")) em.textContent=e.message;
+    }
+}
+
+async function testOllama(){
+    const pill=document.getElementById("os-conn");
+    if(!pill) return;
+    if(setEl("provider").value==="disabled"){pill.className="pill";pill.textContent="AI is disabled";return;}
+    pill.className="pill";pill.textContent="Checking Ollama…";
+    try{
+        const res=await fetch("/api/outreach/settings/models",{method:"POST",headers:SET_JSON,body:JSON.stringify({ollama_url:setEl("ollama_url").value})});
+        const d=await res.json();
+        if(!document.getElementById("os-conn")) return;
+        if(!d.ok) throw new Error(d.error||"Ollama is not reachable");
+        document.getElementById("os-models").innerHTML=d.models.map(m=>`<option value="${esc(m)}"></option>`).join("");
+        const cur=setEl("model").value.trim();
+        const found=!cur||d.models.includes(cur)||d.models.includes(cur+":latest");
+        pill.className="pill "+(found?"ok":"err");
+        pill.textContent="Connected · "+d.models.length+(d.models.length===1?" model":" models")+(found?"":" · \""+cur+"\" is not installed");
+    }catch(e){
+        if(document.getElementById("os-conn")){pill.className="pill err";pill.textContent=e.message;}
+    }
+}
+
+async function saveOutreachSettings(){
+    const btn=document.getElementById("os-save");
+    if(!btn||btn.disabled) return;
+    btn.disabled=true;
+    updateBar("Saving…");
+    try{
+        const res=await fetch("/api/outreach/settings",{method:"POST",headers:SET_JSON,body:JSON.stringify(readForm())});
+        const d=await res.json();
+        if(!res.ok) throw new Error(d.error||"Save failed");
+        if(d.modes) SET_MODES=d.modes;
+        settingsSaved=d.settings;
+        renderModeCards();
+        setForm(d.settings);
+        settingsSnap=JSON.stringify(readForm());
+        refreshSidebar({...d.settings,modes:SET_MODES});
+        updateBar("Settings saved.","ok");
+        refreshPreview();
+    }catch(e){
+        updateBar(e.message,"err");
+        btn.disabled=false;
+    }
+}
+
+function discardSettings(){
+    setForm(settingsSaved);
+    updateBar("Changes discarded.");
+    refreshPreview();
+}
+
+async function resetOutreachSettings(){
+    if(!confirm("Restore every Outreach Setting to its default?")) return;
+    try{
+        const res=await fetch("/api/outreach/settings/reset",{method:"POST"});
+        const d=await res.json();
+        if(!res.ok) throw new Error("Reset failed");
+        if(d.modes) SET_MODES=d.modes;
+        settingsSaved=d.settings;
+        renderModeCards();
+        setForm(d.settings);
+        settingsSnap=JSON.stringify(readForm());
+        refreshSidebar({...d.settings,modes:SET_MODES});
+        updateBar("Defaults restored.","ok");
+        refreshPreview();
+        testOllama();
+    }catch(e){
+        updateBar(e.message,"err");
+    }
+}
+
+function exportSettings(){
+    const blob=new Blob([JSON.stringify(readForm(),null,2)],{type:"application/json"});
+    const a=document.createElement("a");
+    a.href=URL.createObjectURL(blob);
+    a.download="outreach-settings.json";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+}
+
+async function importSettings(file){
+    if(!file) return;
+    try{
+        const data=JSON.parse(await file.text());
+        if(!data||typeof data!=="object"||Array.isArray(data)) throw new Error("File must hold a settings object");
+        let n=0;
+        SET_FIELDS.forEach(f=>{
+            if(f.key in data&&setEl(f.key)){setEl(f.key).value=data[f.key];n++;}
+        });
+        if(!n) throw new Error("No known settings found in that file");
+        onSettingsChange();
+        updateBar("Imported "+n+" settings. Review them, then save.","dirty");
+        testOllama();
+    }catch(e){
+        updateBar("Import failed: "+e.message,"err");
+    }
+}
+
+async function outreachSettings(){
+    try{
+        const res=await fetch("/api/outreach/settings");
+        if(!res.ok) throw new Error("Unable to load settings");
+        const data=await res.json();
+        settingsSaved=data;
+        if(data.modes) SET_MODES=data.modes;
+        refreshSidebar(data);
+
+        view.innerHTML=`
+            <small>OUTREACH / SETTINGS</small>
+            <h1>Outreach <span class="orange">Settings</span></h1>
+            <p>Everything here is editable. Changes apply to the next AI request after you save.</p>
+            ${SET_SCHEMA.map((g,i)=>`
+                <div class="panel">
+                    <div class="ptop"><h3 class="orange">${esc(g.title)}</h3>${g.id==="ai"?'<span class="pill" id="os-conn">…</span>':''}</div>
+                    <p style="margin-top:0" id="os-note-${g.id}">${esc(g.note)}</p>
+                    <div class="sgrid">${g.fields.map(fieldHTML).join("")}</div>
+                </div>`).join("")}
+            <div class="panel">
+                <div class="ptop"><h3 class="orange">Live Prompt Preview</h3><span class="pill">updates as you type</span></div>
+                <p style="margin-top:0">The exact instructions the AI will receive, using a sample company.</p>
+                <h4>Email prompt</h4><pre class="pv" id="os-pv-email">Loading…</pre>
+                <h4>Research prompt</h4><pre class="pv" id="os-pv-research">Loading…</pre>
+            </div>
+            <div class="panel">
+                <h3 class="orange">Safety Rules</h3>
+                <p style="margin-top:0">Locked on in every mode. Approval is built into the workflow, and the other two checks run on every send.</p>
+                <div class="lock"><input type="checkbox" checked disabled> Draft approval required</div>
+                <div class="lock"><input type="checkbox" checked disabled> Do-not-contact protection</div>
+                <div class="lock"><input type="checkbox" checked disabled> Duplicate simulation protection</div>
+            </div>
+            <div class="panel">
+                <h3 class="orange">Backup</h3>
+                <p style="margin-top:0">Save your settings to a file, or load them on another machine.</p>
+                <button class="ghost" id="os-export">Export settings</button>
+                <button class="ghost" id="os-import">Import settings</button>
+                <input type="file" id="os-file" accept="application/json,.json" style="display:none">
+            </div>
+            <div class="savebar">
+                <span class="msg" id="os-msg"></span>
+                <button class="ghost" id="os-reset">Reset to defaults</button>
+                <button class="ghost" id="os-discard" disabled>Discard</button>
+                <button class="action" id="os-save" disabled>Save settings</button>
+            </div>
+        `;
+
+        renderModeCards();
+        setForm(data);
+        settingsSnap=JSON.stringify(readForm());
+        settingsDirty=false;
+        document.getElementById("os-modes").addEventListener("click",e=>{
+            const c=e.target.closest(".mcard");
+            if(!c||c.disabled) return;
+            setEl("mode").value=c.dataset.mode;
+            onSettingsChange();
+        });
+
+        view.querySelectorAll(".fld input,.fld select,.fld textarea").forEach(el=>{
+            el.addEventListener("input",onSettingsChange);
+            el.addEventListener("change",onSettingsChange);
+        });
+        setEl("ollama_url").addEventListener("change",testOllama);
+        setEl("provider").addEventListener("change",testOllama);
+        setEl("model").addEventListener("change",testOllama);
+        document.getElementById("os-loadmodels").addEventListener("click",testOllama);
+        document.getElementById("os-save").addEventListener("click",saveOutreachSettings);
+        document.getElementById("os-discard").addEventListener("click",discardSettings);
+        document.getElementById("os-reset").addEventListener("click",resetOutreachSettings);
+        document.getElementById("os-export").addEventListener("click",exportSettings);
+        document.getElementById("os-import").addEventListener("click",()=>document.getElementById("os-file").click());
+        document.getElementById("os-file").addEventListener("change",e=>{importSettings(e.target.files[0]);e.target.value="";});
+
+        updateBar();
+        refreshPreview();
+        testOllama();
+    }catch(e){
+        view.textContent=e.message;
+    }
+}
+
+document.addEventListener("keydown",e=>{
+    if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="s"&&document.getElementById("os-save")){
+        e.preventDefault();
+        saveOutreachSettings();
+    }
+});
+
+
+async function generateSummary(id, button) {
+    const output = document.getElementById("ai-summary-" + id);
+
+    button.disabled = true;
+    button.textContent = "Generating...";
+    output.textContent = "Ollama is analyzing collected data...";
+
+    try {
+        const res = await fetch("/api/outreach/ai-research", {
+            method: "POST",
+            headers: {"Content-Type": "application/json"},
+            body: JSON.stringify({lead_id: id})
+        });
+
+        const data = await res.json();
+
+        if (!res.ok) throw new Error(data.error);
+
+        output.textContent = data.summary;
+
+    } catch(e) {
+        output.textContent = e.message;
+    } finally {
+        button.disabled = false;
+        button.textContent = "Generate AI Summary";
+    }
+}
+
+
+function addAIComposeButton() {
+    const button = document.createElement("button");
+
+    button.className = "action";
+    button.textContent = "Generate AI Email";
+    button.onclick = () => generateComposeEmail(button);
+
+    view.appendChild(button);
+
+    const message = document.createElement("p");
+    message.id = "aiComposeMessage";
+    view.appendChild(message);
+}
+
+async function generateComposeEmail(button) {
+    const recipient = view.querySelector("select");
+    const subject = view.querySelector("input");
+    const body = view.querySelector("textarea");
+    const message = document.getElementById("aiComposeMessage");
+
+    if (!recipient || !subject || !body) {
+        message.textContent = "Compose fields not found";
+        return;
+    }
+
+    if ((subject.value.trim() || body.value.trim()) &&
+        !confirm("Replace current email with AI-generated text?")) {
+        return;
+    }
+
+    button.disabled = true;
+    button.textContent = "Generating...";
+    message.textContent = "Ollama is generating your email...";
+
+    try {
+        const res = await fetch("/api/outreach/ai-compose", {
+            method: "POST",
+            headers: {"Content-Type": "application/json"},
+            body: JSON.stringify({
+                lead_id: Number(recipient.value)
+            })
+        });
+
+        const data = await res.json();
+
+        if (!res.ok) throw new Error(data.error);
+
+        const lines = data.email.trim().split("\\n");
+        const first = lines.shift() || "";
+
+        if (/^Subject:/i.test(first)) {
+            subject.value = first.replace(/^Subject:/i, "").trim();
+            body.value = lines.join("\\n").trim();
+        } else {
+            subject.value = "Business Introduction";
+            body.value = data.email;
+        }
+
+        message.textContent =
+            "AI draft generated. Review before saving.";
+
+    } catch(e) {
+        message.textContent = e.message;
+    } finally {
+        button.disabled = false;
+        button.textContent = "Generate AI Email";
+    }
+}
+
+const originalCompose = compose;
+
+compose = async function() {
+    await originalCompose();
+    addAIComposeButton();
+};
+
+</script>
+</body>
+</html>

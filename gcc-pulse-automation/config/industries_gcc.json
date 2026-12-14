@@ -1,0 +1,32 @@
+{
+ "countries": {
+  "United Arab Emirates": {"code":"AE","tld":".ae","phone":"971","ar":"الإمارات","flag":"🇦🇪"},
+  "Saudi Arabia": {"code":"SA","tld":".sa","phone":"966","ar":"السعودية","flag":"🇸🇦"},
+  "Qatar": {"code":"QA","tld":".qa","phone":"974","ar":"قطر","flag":"🇶🇦"},
+  "Kuwait": {"code":"KW","tld":".kw","phone":"965","ar":"الكويت","flag":"🇰🇼"},
+  "Oman": {"code":"OM","tld":".om","phone":"968","ar":"عمان","flag":"🇴🇲"},
+  "Bahrain": {"code":"BH","tld":".bh","phone":"973","ar":"البحرين","flag":"🇧🇭"}
+ },
+ "industries": {
+  "oil_gas": {"label":"Oil & Gas","en":["oil and gas","petroleum","petrochemical"],"ar":["نفط","غاز"]},
+  "construction": {"label":"Construction","en":["construction","contracting","engineering"],"ar":["مقاولات","إنشاءات"]},
+  "real_estate": {"label":"Real Estate","en":["real estate","property development"],"ar":["عقارات","تطوير عقاري"]},
+  "banking_finance": {"label":"Banking & Finance","en":["bank","financial services","investment"],"ar":["بنك","خدمات مالية"]},
+  "insurance": {"label":"Insurance","en":["insurance","takaful"],"ar":["تأمين"]},
+  "healthcare": {"label":"Healthcare","en":["healthcare","hospital","medical"],"ar":["رعاية صحية","مستشفى"]},
+  "logistics": {"label":"Logistics & Shipping","en":["logistics","freight","shipping"],"ar":["خدمات لوجستية","شحن"]},
+  "retail": {"label":"Retail & Trading","en":["retail","trading","wholesale"],"ar":["تجزئة","تجارة"]},
+  "hospitality": {"label":"Hospitality & Tourism","en":["hotel","hospitality","tourism"],"ar":["فنادق","سياحة"]},
+  "technology": {"label":"Technology & IT","en":["information technology","software","IT solutions"],"ar":["تكنولوجيا المعلومات","برمجيات"]},
+  "telecom": {"label":"Telecom","en":["telecommunications","telecom"],"ar":["اتصالات"]},
+  "manufacturing": {"label":"Manufacturing","en":["manufacturing","industrial","factory"],"ar":["صناعة","مصنع"]},
+  "education": {"label":"Education & Training","en":["education","training institute","university"],"ar":["تعليم","تدريب"]},
+  "energy_utilities": {"label":"Energy & Utilities","en":["energy","renewable","utilities","water"],"ar":["طاقة","كهرباء ومياه"]},
+  "aviation": {"label":"Aviation","en":["aviation","airline","airport services"],"ar":["طيران"]},
+  "automotive": {"label":"Automotive","en":["automotive","car dealer","auto parts"],"ar":["سيارات"]},
+  "food_beverage": {"label":"Food & Beverage","en":["food and beverage","restaurant group","food manufacturing"],"ar":["أغذية","مطاعم"]},
+  "media_advertising": {"label":"Media & Advertising","en":["advertising agency","media","marketing agency"],"ar":["إعلام","دعاية وإعلان"]},
+  "consulting_legal": {"label":"Consulting & Legal","en":["consulting","law firm","advisory"],"ar":["استشارات","محاماة"]},
+  "free_zones": {"label":"Free Zones & Investment","en":["free zone","investment authority","business park"],"ar":["منطقة حرة","استثمار"]}
+ }
+}
